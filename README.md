@@ -294,6 +294,8 @@ Some **popular CI/CD tools** are: Jenkins, TeamCity, CircleCI, Bamboo, GitLab, a
 
 ### 10. Learn Monitoring & Observability
 
+- [DevOps Registry Status MCP](https://www.mcpstamp.com/free-servers/devops-registry-status-mcp/) - Free MCP server for checking live status across package registries, CI/CD platforms, and cloud services.
+
 Monitoring entails overseeing the entire development process from planning, development, integration and testing, deployment, and operations. It involves a complete and **real-time view** of the status of applications, services, and infrastructure in the production environment.
 
 This is especially important when our software is in **production**, and we need to track all kinds of issues in our infrastructure and application.

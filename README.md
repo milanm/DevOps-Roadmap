@@ -172,6 +172,7 @@ Here you will need to know what is **forward and reverse proxies**, **caching se
 - [What is load balancing?](https://www.cloudflare.com/en-gb/learning/performance/what-is-load-balancing/) <sup>FREE</sup>
 - [What is a Firewall?](https://www.checkpoint.com/cyber-hub/network-security/what-is-firewall/) <sup>FREE</sup>
 - [The NGINX Handbook](https://www.freecodecamp.org/news/the-nginx-handbook/) <sup>FREE</sup>
+- [NGINX Reverse Proxy Config Generator](https://nocthost.com/tools/nginx-reverse-proxy-generator) <sup>FREE</sup>
 - [Learn Apache Server](https://www.twaino.com/en/blog/website-creation/apache-server-2/) <sup>FREE</sup>
 - [Learn IIS](https://www.dnsstuff.com/windows-iis-server-tools) <sup>FREE</sup>
 

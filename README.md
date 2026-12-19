@@ -193,6 +193,7 @@ Docker Compose is important as pre-requisite for Kubernetes. It is a tool for de
 - [Docker Tutorial for Beginners by TechWorld with Nana](https://www.youtube.com/watch?v=3c-iBn73dDE) <sup>FREE</sup>
 - [Ultimate Docker Compose Tutorial by TechWorld with Nana](https://www.youtube.com/watch?v=SXwC9fSwct8) <sup>FREE</sup>
 - [Docker Mastery: with Kubernetes + Swarm from a Docker Captain](https://www.udemy.com/course/docker-mastery/) <sup>Udemy course</sup>
+- [Docker Deep Dive by IT Playbook](https://itplaybook.org/courses/docker-deep-dive/index.html) <sup>FREE and PAID</sup>
 - [What is Service Mesh?](https://www.redhat.com/en/topics/microservices/what-is-a-service-mesh) <sup>FREE</sup>
 - [DevOps with Kubernetes](https://devopswithkubernetes.com/) <sup>FREE</sup>
 - [OCI Specification](https://github.com/opencontainers/image-spec/blob/main/spec.md)

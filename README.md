@@ -20,16 +20,6 @@ If you find this repository helpful, consider supporting me on Patreon:
 
 If you like or are using this project to learn or start your solution, please give it a star. Thanks!
 
-<p align="left">
- <a href="https://www.star-history.com/milanm/devops-roadmap">
-  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/badge?repo=milanm/DevOps-Roadmap&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/badge?repo=milanm/DevOps-Roadmap" />
-   <img alt="Star History Rank" src="https://api.star-history.com/badge?repo=milanm/DevOps-Roadmap" />
-  </picture>
- </a>
-</p>
-
 ## DevOps Roadmap
 
 Here is the complete DevOps roadmap.
